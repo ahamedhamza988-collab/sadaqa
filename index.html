@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>فقيدتنا الغالية</title>
+<meta name="claude:search" content="صفحة عربية هادئة على روح فقيدة، فيها صورتها وآيات من سورة الفجر ودعاء. يستخدم الزائر السبحة الإلكترونية وعدادات الاستغفار ويقرأ سور الإخلاص والفلق والناس بالرسم العثماني. ألوانها رمادي دافئ وأخضر ورق الشجر وأبيض. صدقة جارية، صفحة عزاء، memorial page.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--taupe:#655c54;--deep:#4a433d;--leaf:#3e5240;--leaf2:#4f6751;--pearl:#f5f3f8;--white:#fff;--ink:#35302c;--soft:#665e57;--line:#d9d4dc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--deep);color:var(--ink);font:17px/1.9 "Noto Naskh Arabic","Traditional Arabic",serif;overflow-x:clip}
+section,footer{padding:clamp(48px,7vw,88px) max(5vw,16px)}
+.in{max-width:1080px;margin:auto}
+h1,h2,h3,p{margin:0}
+h2{font-size:clamp(28px,5vw,38px);line-height:1.4;font-weight:600;text-align:center}
+.sub{text-align:center;margin:6px auto 0;max-width:34em}
+.q{font-family:"Amiri Quran","Noto Naskh Arabic",serif;font-weight:400}
+.n{white-space:nowrap}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #9fb79f;outline-offset:3px}
+
+/* الصورة والآيات */
+.hero{position:relative;overflow:hidden;text-align:center;color:#fff;padding-top:clamp(24px,4vw,44px);
+ background:radial-gradient(60% 520px at 50% 270px,#968a7e,transparent),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' fill='none' stroke='%23fff' stroke-opacity='.07'%3E%3Cpath d='M22 22h44v44H22zM44 12.900 75.100 44 44 75.100 12.900 44zM44 0v12.900M44 75.100V88M0 44h12.900M75.100 44H88'/%3E%3C/svg%3E") center top,var(--taupe)}
+.hero>.in{position:relative;z-index:1}
+.inna{font-size:clamp(18px,3.4vw,23px)}
+.arch{width:min(72vw,350px);margin:16px auto 20px;padding:9px;border:1px solid #ffffff8c;border-radius:999px 999px 16px 16px}
+.arch img{display:block;width:100%;height:auto;aspect-ratio:976/1240;object-fit:cover;object-position:50% 0;border-radius:999px 999px 9px 9px;background:#8d8278}
+h1{font-size:clamp(32px,6vw,44px);line-height:1.4;font-weight:600}
+.ayat{font-size:clamp(25px,5vw,40px);line-height:2.25;max-width:21em;margin:14px auto 0;text-wrap:balance}
+.src{font-size:15px;margin-top:8px}
+.petal{position:absolute;top:-30px;width:15px;height:20px;border-radius:80% 10% 70% 30%;background:linear-gradient(#fff,#e9e4ee);opacity:0;animation:fall 17s linear infinite}
+@keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:.75}80%{opacity:.5}100%{transform:translate(70px,900px) rotate(400deg);opacity:0}}
+
+/* الدعاء */
+.dua{background:var(--pearl);text-align:center}
+.dua blockquote{margin:18px auto 0;max-width:33em;font-size:clamp(19px,3vw,24px);line-height:2.2}
+
+/* السبحة */
+.sib{background:var(--leaf);color:#fff}
+.opts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:24px auto 8px;max-width:760px}
+.opts button{min-height:46px;padding:4px 18px;border:1px solid #ffffff73;border-radius:23px;background:none}
+.opts [aria-pressed=true]{background:#fff;color:var(--leaf);border-color:#fff;font-weight:600}
+#tap{position:relative;display:block;width:min(100%,430px);margin:auto;padding:0;border:0;background:none;border-radius:40px;user-select:none;-webkit-user-select:none}
+#tap svg{display:block;width:100%}
+#tap circle{transition:fill .25s}
+#tap:active .mid{transform:translate(-50%,-50%) scale(.97)}
+.mid{position:absolute;top:41%;left:50%;width:62%;transform:translate(-50%,-50%);display:grid;line-height:1.5;transition:transform .12s}
+#say{font-size:clamp(18px,4.6vw,23px)}
+#num{font-size:clamp(62px,17vw,86px);line-height:1.2;font-weight:600;font-variant-numeric:tabular-nums}
+.mid small{font-size:15px}
+.acts{display:flex;gap:12px;justify-content:center;margin-top:14px}
+.acts button{min-height:46px;padding:4px 24px;border:0;border-radius:12px;background:var(--leaf2)}
+
+/* الاستغفار */
+.ist{background:var(--white)}
+.ist .sub,.sur .sub{color:var(--soft)}
+#cnt{margin-top:28px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:10px 16px;border-bottom:1px solid var(--line);padding:14px 0}
+.row p{font-size:clamp(18px,2.8vw,22px);line-height:1.9}
+.row .add{min-width:108px;min-height:64px;border:0;border-radius:14px;background:var(--leaf);color:#fff;font-size:29px;font-weight:600;line-height:1.3;font-variant-numeric:tabular-nums}
+.row .add:active{background:var(--leaf2)}
+.row .zero{min-width:52px;min-height:46px;border:0;background:none;color:var(--soft);font-size:15px;text-decoration:underline;text-underline-offset:5px}
+#all{text-align:center;margin-top:20px;font-size:19px}
+#all b{color:var(--leaf);font-size:25px}
+
+/* السور */
+.sur{background:var(--pearl)}
+.sur .in{max-width:860px}
+.sur article{margin-top:32px;padding:7px;background:#fff;border:1px solid #a89c90;border-radius:16px}
+.sur article>div{border:1px solid #cfc6be;border-radius:10px;padding:0 clamp(14px,4vw,40px) 26px;text-align:center}
+.sur h3{width:fit-content;min-width:220px;margin:0 auto;padding:5px 32px 8px;background:var(--taupe);color:#fff;border-radius:0 0 26px 26px;font-size:23px;font-weight:600}
+.bsm{font-size:clamp(21px,3.6vw,27px);line-height:2.2;margin-top:14px;color:var(--leaf)}
+.txt{font-size:clamp(25px,4.6vw,35px);line-height:2.3;text-wrap:pretty}
+
+footer{background:var(--deep);color:#fff;text-align:center;padding-block:40px}
+footer .big{font-size:21px}
+footer .c{font-size:14px;margin-top:16px;padding-top:16px;border-top:1px solid #ffffff33}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr) auto}.row p{grid-column:1/-1}.row .add{grid-column:1;grid-row:2}}
+@media(prefers-reduced-motion:reduce){.petal{display:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <span class="petal" style="right:8%"></span><span class="petal" style="right:24%;animation-delay:-6s;animation-duration:21s"></span><span class="petal" style="right:47%;animation-delay:-13s;animation-duration:24s"></span><span class="petal" style="right:71%;animation-delay:-3s;animation-duration:19s"></span><span class="petal" style="right:90%;animation-delay:-10s"></span>
+  <div class="in">
+    <p class="inna">إنّا لله وإنّا إليه راجعون</p>
+    <div class="arch"><img src="photo.jpg" width="976" height="1280" alt="صورة فقيدتنا الغالية رحمها الله"></div>
+    <h1>فقيدتنا الغالية</h1>
+    <p>رحمها الله وغفر لها وأسكنها فسيح جناته</p>
+    <p class="q ayat">﴿ يَٰٓأَيَّتُهَا ٱلنَّفْسُ <span class="n">ٱلْمُطْمَئِنَّةُ&nbsp;۝٢٧</span> ٱرْجِعِىٓ إِلَىٰ رَبِّكِ رَاضِيَةًۭ <span class="n">مَّرْضِيَّةًۭ&nbsp;۝٢٨</span> فَٱدْخُلِى فِى <span class="n">عِبَٰدِى&nbsp;۝٢٩</span> وَٱدْخُلِى <span class="n">جَنَّتِى&nbsp;۝٣٠</span> ﴾</p>
+    <p class="src">سورة الفجر</p>
+  </div>
+</section>
+
+<section class="dua">
+  <div class="in">
+    <h2>ادعُ لها</h2>
+    <blockquote>اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا، وَعَافِهَا وَاعْفُ عَنْهَا، وَأَكْرِمْ نُزُلَهَا، وَوَسِّعْ مُدْخَلَهَا، وَاغْسِلْهَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهَا مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ</blockquote>
+  </div>
+</section>
+
+<section class="sib">
+  <div class="in">
+    <h2>السبحة</h2>
+    <p class="sub">اختر الذكر، ثم المس السبحة مع كل تسبيحة</p>
+    <div class="opts" id="opts"></div>
+    <button id="tap" aria-label="سبّح"><svg viewBox="0 0 400 470" id="beads" aria-hidden="true"></svg>
+      <span class="mid"><span id="say"></span><span id="num" aria-live="polite">٠</span><small id="lap"></small></span></button>
+    <div class="acts"><button id="undo">تراجع</button><button id="reset">ابدأ من جديد</button></div>
+  </div>
+</section>
+
+<section class="ist">
+  <div class="in">
+    <h2>عدادات الاستغفار</h2>
+    <p class="sub">المس الرقم مع كل مرة، والعدد يُحفظ على جهازك</p>
+    <div id="cnt"></div>
+    <p id="all">مجموع ما ذكرت: <b id="sum">٠</b></p>
+  </div>
+</section>
+
+<section class="sur">
+  <div class="in">
+    <h2>اقرأ لها</h2>
+    <p class="sub">واجعل ثواب قراءتك هدية لروحها</p>
+    <article><div><h3>سورة الإخلاص</h3><p class="q bsm">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p><p class="q txt">قُلْ هُوَ ٱللَّهُ <span class="n">أَحَدٌ&nbsp;۝١</span> ٱللَّهُ <span class="n">ٱلصَّمَدُ&nbsp;۝٢</span> لَمْ يَلِدْ وَلَمْ <span class="n">يُولَدْ&nbsp;۝٣</span> وَلَمْ يَكُن لَّهُۥ كُفُوًا <span class="n">أَحَدٌۢ&nbsp;۝٤</span></p></div></article>
+    <article><div><h3>سورة الفلق</h3><p class="q bsm">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p><p class="q txt">قُلْ أَعُوذُ بِرَبِّ <span class="n">ٱلْفَلَقِ&nbsp;۝١</span> مِن شَرِّ مَا <span class="n">خَلَقَ&nbsp;۝٢</span> وَمِن شَرِّ غَاسِقٍ إِذَا <span class="n">وَقَبَ&nbsp;۝٣</span> وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى <span class="n">ٱلْعُقَدِ&nbsp;۝٤</span> وَمِن شَرِّ حَاسِدٍ إِذَا <span class="n">حَسَدَ&nbsp;۝٥</span></p></div></article>
+    <article><div><h3>سورة الناس</h3><p class="q bsm">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p><p class="q txt">قُلْ أَعُوذُ بِرَبِّ <span class="n">ٱلنَّاسِ&nbsp;۝١</span> مَلِكِ <span class="n">ٱلنَّاسِ&nbsp;۝٢</span> إِلَٰهِ <span class="n">ٱلنَّاسِ&nbsp;۝٣</span> مِن شَرِّ ٱلْوَسْوَاسِ <span class="n">ٱلْخَنَّاسِ&nbsp;۝٤</span> ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ <span class="n">ٱلنَّاسِ&nbsp;۝٥</span> مِنَ ٱلْجِنَّةِ <span class="n">وَٱلنَّاسِ&nbsp;۝٦</span></p></div></article>
+  </div>
+</section>
+
+<footer>
+  <div class="in">
+    <p class="big">اللهم اجعل قبرها روضة من رياض الجنة</p>
+    <p class="c">© ٢٠٢٦ جميع حقوق الموقع محفوظة لدى <bdi dir="ltr">Mohamed Hamza</bdi></p>
+  </div>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i), ar=n=>n.toLocaleString('ar-EG');
+const KEY='sadaqa-v1';
+const DH=['سبحان الله','الحمد لله','الله أكبر','لا إله إلا الله','أستغفر الله','اللهم صلِّ على محمد'];
+const IS=['أستغفر الله','أستغفر الله وأتوب إليه','أستغفر الله العظيم الذي لا إله إلا هو الحيّ القيوم وأتوب إليه','سبحان الله وبحمده، أستغفر الله وأتوب إليه','اللهم اغفر لها وارحمها'];
+let s={d:0,m:DH.map(()=>0),c:IS.map(()=>0)}, past=[];
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&o.m.length===DH.length&&o.c.length===IS.length)s=o}catch(e){}
+
+// 33 حبة على خيط، وتبدأ من عند الشرابة
+const N=33;
+$('beads').innerHTML='<ellipse cx="200" cy="192" rx="172" ry="172" fill="none" stroke="#a9bda9" stroke-width="2"/>'+
+ '<path d="M200 364V392" stroke="#a9bda9" stroke-width="3"/><g stroke="#e8e4ee" stroke-width="2.500" stroke-linecap="round">'+
+ [-14,-9,-4.5,0,4.5,9,14].map(x=>`<path d="M200 412Q${200+x*.9} 432 ${200+x} 462"/>`).join('')+'</g>'+
+ '<rect x="191" y="364" width="18" height="36" rx="9" fill="#fff"/><circle cx="200" cy="407" r="10" fill="#e8e4ee"/>'+
+ Array.from({length:N},(_,i)=>{const a=Math.PI/2+(i+1)*2*Math.PI/(N+1),x=200+172*Math.cos(a),y=192+172*Math.sin(a);
+  return `<circle class="b" cx="${x}" cy="${y}" r="13.500"/><circle cx="${x-4}" cy="${y-5}" r="3.500" fill="#fff" fill-opacity=".55"/>`}).join('');
+const beads=[...document.querySelectorAll('.b')];
+
+$('opts').innerHTML=DH.map((t,i)=>`<button id="dh${i}" data-i="${i}">${t}</button>`).join('');
+$('cnt').innerHTML=IS.map((t,i)=>`<div class="row"><p>${t}</p><button class="add" id="add${i}" data-add="${i}" aria-label="عدّ: ${t}"></button><button class="zero" id="zero${i}" data-zero="${i}" aria-label="تصفير: ${t}">تصفير</button></div>`).join('');
+
+const draw=()=>{
+ const n=s.m[s.d], on=n?((n-1)%N)+1:0, laps=Math.floor(n/N);
+ $('say').textContent=DH[s.d]; $('num').textContent=ar(n);
+ $('lap').textContent=laps?`أتممت ${ar(laps)} × ${ar(N)}`:`من ${ar(N)}`;
+ beads.forEach((b,i)=>b.setAttribute('fill',i<on?'#ffffff':'#6d866f'));
+ DH.forEach((_,i)=>$('dh'+i).setAttribute('aria-pressed',i===s.d));
+ IS.forEach((_,i)=>$('add'+i).textContent=s.c[i]?ar(s.c[i]):'اضغط');
+ $('sum').textContent=ar([...s.m,...s.c].reduce((a,b)=>a+b,0));
+ try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}
+};
+const buzz=t=>{try{navigator.vibrate&&navigator.vibrate(t)}catch(e){}};
+$('opts').onclick=e=>{const b=e.target.closest('button');if(b){s.d=+b.dataset.i;draw()}};
+$('tap').onclick=()=>{past.push([s.d,s.m[s.d]]);if(past.length>200)past.shift();s.m[s.d]++;buzz(s.m[s.d]%N?12:[60,50,60]);draw()};
+$('reset').onclick=()=>{if(s.m[s.d]){past.push([s.d,s.m[s.d]]);s.m[s.d]=0;draw()}};
+$('undo').onclick=()=>{const p=past.pop();if(p){s.d=p[0];s.m[p[0]]=p[1];draw()}};
+$('cnt').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.add){s.c[b.dataset.add]++;buzz(12)}else s.c[b.dataset.zero]=0;draw()};
+draw();
+}
+</script>
+</body>
+</html>
